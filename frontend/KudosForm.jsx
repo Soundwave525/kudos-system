@@ -1,0 +1,1 @@
+export default function KudosForm(){return <form><textarea maxLength={500}/><button>Send</button></form>}

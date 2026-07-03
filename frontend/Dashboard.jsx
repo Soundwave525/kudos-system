@@ -1,0 +1,1 @@
+export default function Dashboard(){return <div><h1>Kudos Dashboard</h1></div>}

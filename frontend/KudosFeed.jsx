@@ -1,0 +1,1 @@
+export default function KudosFeed(){return <div>Recent Kudos Feed</div>}
